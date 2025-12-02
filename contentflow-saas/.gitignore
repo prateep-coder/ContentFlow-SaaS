@@ -1,0 +1,95 @@
+# -------------------------
+# Node modules (backend + frontend)
+# -------------------------
+node_modules/
+**/node_modules/
+
+# -------------------------
+# Environment Variables
+# -------------------------
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+*.env
+
+# -------------------------
+# Logs
+# -------------------------
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+pnpm-error.log*
+lerna-debug.log*
+logs/
+*.log
+
+# -------------------------
+# Build output
+# -------------------------
+dist/
+build/
+.out/
+.next/
+.vercel/
+.cache/
+.temp/
+
+# -------------------------
+# IDE & Editor settings
+# -------------------------
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# -------------------------
+# OS Files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Vite cache
+# -------------------------
+vite.config.ts.timestamp*
+vite.config.js.timestamp*
+.vite/
+
+# -------------------------
+# Temporary files
+# -------------------------
+*.tmp
+*.temp
+*.pid
+*.seed
+*.pid.lock
+
+# -------------------------
+# Lock files
+# -------------------------
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# -------------------------
+# TypeScript cache
+# -------------------------
+*.tsbuildinfo
+
+# -------------------------
+# Optional: Prevent env directory from uploading
+# -------------------------
+/backend/.env
+/frontend/.env
+
+# -------------------------
+# Uploads folder (if your app handles file uploads)
+# -------------------------
+uploads/
+public/uploads/
